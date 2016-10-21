@@ -11,5 +11,3 @@ Record Information:
 Some CBash Internals Documented:
 * [Record Building Blocks](https://github.com/wrye-bash/CBash/wiki/Record-Building-Blocks)
 
---------
-Content copied from Lojack's Wiki here: https://github.com/lojack5/CBash/wiki

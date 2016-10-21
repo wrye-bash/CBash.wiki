@@ -40,6 +40,3 @@ The **OFST** (Offset?) subrecord for Worlds has not been decoded by any public t
 
 #### OBME Data
 OBME adds extra data to some records, most of which is completely decoded.  The only bits that are not decoded (because it's not needed, not for lack of information) are the **DATA** and **DATX** subrecords added by OBME.
-
---------
-Content copied from Lojack's Wiki here: https://github.com/lojack5/CBash/wiki

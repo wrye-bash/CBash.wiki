@@ -46,6 +46,3 @@ Standardize the interface to each of these classes:
 6. Come up with a good way to return the address of value, etc.  This is mostly for the GetAttribute API function.  Most cases you end up with code like: `&DNAM.value` and `FULL.value`.  Basically I want to take away the need to use `.value` at all in the code.  This one is tricky in that I don't want to overload the `&` reference operator, as that can end up giving very unintuitive results in places.  Perhaps do it in the form of a functions (`addr()`), or overload the `()` operator, or perhaps the `*` operator.
 7. I also want to combine the `***SimpleSubRecord` and `***SimpleFloatRecord` types, via template specialization.  Less names to remember that way.
 8. Possibly do away with the `Req****` and `Opt****` types, and instead implement wrapper templates (similar to the `ReqCounted` and `OptCounted` templates) that will wrap around the applicable type.  Once again, less names to remember that way.
-
---------
-Content copied from Lojack's Wiki here: https://github.com/lojack5/CBash/wiki

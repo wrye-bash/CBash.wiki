@@ -31,5 +31,3 @@ All other records are skipped:
 The following have a GRUP in Skyrim.esm, but do not seem to exist otherwise:
 * CLDC, HAIR, RGDL, SCPT, SCOL, PWAT
 
---------
-Content copied from Lojack's Wiki here: https://github.com/lojack5/CBash/wiki
