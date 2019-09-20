@@ -1,2 +1,1 @@
-[Building CBash](https://github.com/wrye-bash/CBash/blob/master/docs/BUILD.md)
-
+[Building CBash](https://github.com/wrye-bash/CBash/blob/dev/docs/BUILD.md)
