@@ -1,1 +1,1 @@
-Content originally found in Lojack's [Wiki](https://github.com/lojack5/CBash/wiki)
+Some of the content was adapted from [Lojack's Wiki](https://github.com/lojack5/CBash/wiki)
